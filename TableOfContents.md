@@ -1,0 +1,12 @@
+#Table Of Contents
+
+[https://code.google.com/p/biocode-fims/wiki/GettingStarted Running Biocode FIMS]
+  * [https://code.google.com/p/biocode-fims/wiki/WebVersion Web Version]
+  * [https://code.google.com/p/biocode-fims/wiki/GeneiousPluginInstallation Geneious Plugin]
+  * [https://code.google.com/p/biocode-fims/wiki/CommandLine Command-line Version]
+
+[https://code.google.com/p/biocode-fims/wiki/troubleShooting Troubleshooting]
+
+Installation (for developers)
+  * [https://code.google.com/p/biocode-fims/wiki/Installation FIMS Installation]
+  * [https://code.google.com/p/bcid/wiki/Installation BCID installation] (optional)
