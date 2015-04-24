@@ -1,4 +1,4 @@
-#summary Instructions for the command-line installer
+#Instructions for the command-line installer
 
 = Introduction =
 While the web interface version of the biocode-fims provides many features to make data validation and uploading easy, sometimes it is necessary to batch-validate or batch-load  large numbers of files.  For this reason, we've created the following command-line loader.
