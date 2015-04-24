@@ -29,7 +29,7 @@ Validate and upload to a new dataset called FOODAD:
 
 Here is the complete command-line syntax that supports, validation, upload, and query:
 
-'''usage: fims  [-e <arg>] [-f <arg>] [-F <arg>] [-h] [-i <arg>] [-o <arg>]
+```usage: fims  [-e <arg>] [-f <arg>] [-F <arg>] [-h] [-i <arg>] [-o <arg>]
        [-P <arg>] [-p <arg>] [-q <arg>] [-t] [-U <arg>] [-u]
  -e,--dataset_code <arg>       Dataset code.  You will need to obtain a
                                data code before loading data
@@ -48,4 +48,4 @@ Here is the complete command-line syntax that supports, validation, upload, and 
  -t,--triplify                 Triplify only (upload process triplifies)
  -U,--username <arg>           Username (for uploading data)
  -u,--upload                   Upload
-'''
+```
