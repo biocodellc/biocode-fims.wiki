@@ -21,11 +21,15 @@ The online application automatically detects the project code while the command-
 
 Perform a simple validation:
 
-```./fims -i {path_to_data_file} -p {project_id}```
+```
+./fims -i {path_to_data_file} -p {project_id}
+```
 
 Validate and upload to a new dataset called FOODAD:
 
-```./fims -u -i {path_to_data_file} -p {project_id} -e FOODAD -U {user} -P {password}```
+```
+./fims -u -i {path_to_data_file} -p {project_id} -e FOODAD -U {user} -P {password}
+```
 
 Here is the complete command-line syntax that supports, validation, upload, and query:
 
