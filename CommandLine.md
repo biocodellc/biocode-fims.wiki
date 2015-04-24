@@ -15,7 +15,7 @@ Knowledge of running applications from the command-line on these systems
   * chmod +x {file_name}
   * run the program in the spot where it downloads (the installer may build symbolic links on your system)
 
-= Running the biocode-fims from the command-line =
+**Running the biocode-fims from the command-line**
 
 The online application automatically detects the project code while the command-line version does NOT.  Thus, you must lookup the right project code at [http://biscicol.org/id/projectService/list Project Lookup Site].  Once you have the project code, validating and uploading data is easy fairly straightforward.  
 
@@ -25,14 +25,11 @@ Perform a simple validation:
 
 Validate and upload to a new dataset called FOODAD:
 
-{{{
-./fims -u -i {path_to_data_file} -p {project_id} -e FOODAD -U {user} -P {password}
-}}}
+     ./fims -u -i {path_to_data_file} -p {project_id} -e FOODAD -U {user} -P {password}
 
 Here is the complete command-line syntax that supports, validation, upload, and query:
 
-{{{
-usage: fims  [-e <arg>] [-f <arg>] [-F <arg>] [-h] [-i <arg>] [-o <arg>]
+    usage: fims  [-e <arg>] [-f <arg>] [-F <arg>] [-h] [-i <arg>] [-o <arg>]
        [-P <arg>] [-p <arg>] [-q <arg>] [-t] [-U <arg>] [-u]
  -e,--dataset_code <arg>       Dataset code.  You will need to obtain a
                                data code before loading data
@@ -51,4 +48,3 @@ usage: fims  [-e <arg>] [-f <arg>] [-F <arg>] [-h] [-i <arg>] [-o <arg>]
  -t,--triplify                 Triplify only (upload process triplifies)
  -U,--username <arg>           Username (for uploading data)
  -u,--upload                   Upload
-}}}
