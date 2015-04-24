@@ -1,0 +1,1 @@
+Navigate to the page you wish to find using the menu at the right
