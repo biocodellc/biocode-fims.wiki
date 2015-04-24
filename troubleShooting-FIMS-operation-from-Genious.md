@@ -2,7 +2,7 @@
 
 *Troubleshooting*
 
-Following is a list of common error messages encountered when running the FIMS and what these error messages mean.
+If you are working in the Geneious environment, connectinog to FIMS, you can use this trouble-shooting guide for a  list of common error messages encountered when running the FIMS and what these error messages mean.
 
 *Details*
 
