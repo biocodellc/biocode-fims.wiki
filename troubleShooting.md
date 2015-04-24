@@ -1,4 +1,4 @@
-#summary Troubleshooting biocode-fims operation
+#Troubleshooting biocode-fims operation
 
 = Troubleshooting =
 
