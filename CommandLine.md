@@ -1,14 +1,15 @@
 #Instructions for the command-line installer
 
-= Introduction =
+**Introduction**
+
 While the web interface version of the biocode-fims provides many features to make data validation and uploading easy, sometimes it is necessary to batch-validate or batch-load  large numbers of files.  For this reason, we've created the following command-line loader.
 
-= Requirements =
+**Requirements**
 
 UNIX or MacOS operating system.  
 Knowledge of running applications from the command-line on these systems
 
-= Installation =
+**Installation**
 
   * Download the latest Command-Line File listed in the [https://code.google.com/p/biocode-fims/source/browse/trunk/downloads/ downloads folder] labeled beginning with "fims_unix"...
   * chmod +x {file_name}
@@ -20,9 +21,7 @@ The online application automatically detects the project code while the command-
 
 Perform a simple validation:
 
-{{{
-./fims -i {path_to_data_file} -p {project_id}
-}}}
+     ./fims -i {path_to_data_file} -p {project_id}
 
 Validate and upload to a new dataset called FOODAD:
 
