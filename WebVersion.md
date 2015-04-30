@@ -1,4 +1,4 @@
-#Instructions on using the web-version
+#Instructions on using the FIMS web application
 
 **Introduction**
 
