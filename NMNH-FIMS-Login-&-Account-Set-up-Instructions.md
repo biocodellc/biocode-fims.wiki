@@ -1,6 +1,6 @@
 ### *DRAFT* Do not publish on internet (yet)
 
-Recent security upgrades require all Smithsonian SINET account holders to create a series of challenge questions & answers, which are needed to access the FIMS. To set-up these challenge questions:
+Recent security upgrades require all Smithsonian SINET account holders to create answers to a series of challenge questions. These are needed to access the FIMS. To set-up these challenge questions:
 
 1.       Go to https://myid.si.edu (you must access this site from within the SINET firewall for initial registration)
 2.       Sign in with your network username and password
