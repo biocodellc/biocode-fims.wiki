@@ -4,7 +4,7 @@ This should be available within 2 weeks at the latest. In the meantime, you can 
  
 ### 2.)   Can I change the order of the columns in my spreadsheet?
  
-Yes. Right click to select the ENTIRE column you want to move, select “Cut”, then right click the column you would like to insert the cut column in front of. Click “Insert Cut Cells” and your column will be moved to the new location.
+Yes. Right click to select the ENTIRE column you want to move, select “Cut”, then right click the column you would like to insert the cut column to the left of. Click “Insert Cut Cells” and your column will be moved to the new location.
  
 Right clicking on a Mac:
 - Ctrl + click
