@@ -29,15 +29,15 @@ For ease of use, you can make multiple copies of a single NMNH FIMS spreadsheet 
 At this time, each row in the spreadsheet should represent a single collected object including specimens, tissues, and DNAs. When a spreadsheet is submitted to storage, a unique ID called an EZID is assigned to each row of the spreadsheet. This unique ID becomes part of the NMNH data record.
  
 Your collecting trip will probably fall under one of the following scenarios, all which can be accommodated by the NMNH FIMS:
-A.      All collectors are from NMNH, collecting on behalf of the museum
-B.      PIs are from NMNH, some collectors are from other SI units (SERC, STRI, SCBI, etc.). All collected specimens and samples will go to NMNH.
-C.      PIs are from NMNH; some collectors are from other academic institutions or agencies. All collected specimens and samples will go to NMNH.
-D.      PIs are from NMNH, some collectors are from other SI units (SERC, STRI, SCBI, etc.). Some collected specimens and samples will go to NMNH others will go to associated units.
-E.       PIs are from NMNH; some collectors are from other academic institutions. Some collected specimens and samples will go to NMNH others will go to the associated academic institutions or agency.
-F.       PIs are from another SI unit, some collectors are from NMNH. Some collected specimens and samples will go to NMNH others will go to associated units.
-G.     PIs are from another academic institution or agency, some collectors are from NMNH. Some collected specimens and samples will go to NMNH others will go to the associated academic institutions or agency.
+    A.      All collectors are from NMNH, collecting on behalf of the museum  
+    B.      PIs are from NMNH, some collectors are from other SI units (SERC, STRI, SCBI, etc.). All collected specimens and samples will go to NMNH.  
+    C.      PIs are from NMNH; some collectors are from other academic institutions or agencies. All collected specimens and samples will go to NMNH.  
+    D.      PIs are from NMNH, some collectors are from other SI units (SERC, STRI, SCBI, etc.). Some collected specimens and samples will go to NMNH others will go to associated units.  
+    E.       PIs are from NMNH; some collectors are from other academic institutions. Some collected specimens and samples will go to NMNH others will go to the associated academic institutions or agency.  
+    F.       PIs are from another SI unit, some collectors are from NMNH. Some collected specimens and samples will go to NMNH others will go to associated units.  
+    G.     PIs are from another academic institution or agency, some collectors are from NMNH. Some collected specimens and samples will go to NMNH others will go to the associated academic institutions or agency.  
  
-### ## 6.)   Can I import NMNH FIMS spreadsheets into Google Sheets?
+### 6.)   Can I import NMNH FIMS spreadsheets into Google Sheets?
 At this time, this is an unsupported and untested use case for NMNH FIMS spreadsheets. What we do know is: 1.) users have lost their entire data sets when using Google Sheets (on iPad) and 2.) the drop-down lists and validations built into the Excel spreadsheets through the NMNH FIMS are not transferred to Google Sheets and will need to be re-associated. If you do decide to import your NMNH FIMS Excel workbook into Google Sheets, you do so at your own risk.
  
 We are interested in learning about your experiences and outcomes should you choose to use Google Sheets (the good, the bad, and the ugly). Always make sure to back up your data regardless of the system you choose to use.
