@@ -1,6 +1,6 @@
 ### 1.)   When will the NMNH FIMS be available outside the firewall?
  
-This should be available within 4 weeks at the latest. In the meantime, you can access the NMNH FIMS through Firefox on CITRIX.
+This should be available within 2 weeks at the latest. In the meantime, you can access the NMNH FIMS through Firefox on CITRIX.
  
 ### 2.)   Can I change the order of the columns in my spreadsheet?
  
