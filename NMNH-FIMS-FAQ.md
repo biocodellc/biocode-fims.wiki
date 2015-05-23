@@ -30,11 +30,17 @@ At this time, each row in the spreadsheet should represent a single collected ob
  
 Your collecting trip will probably fall under one of the following scenarios, all which can be accommodated by the NMNH FIMS:  
 1.      All collectors are from NMNH, collecting on behalf of the museum  
+
 2.      PIs are from NMNH, some collectors are from other SI units (SERC, STRI, SCBI, etc.). All collected specimens and samples will go to NMNH.  
+
 3.      PIs are from NMNH; some collectors are from other academic institutions or agencies. All collected specimens and samples will go to NMNH.  
+
 4.      PIs are from NMNH, some collectors are from other SI units (SERC, STRI, SCBI, etc.). Some collected specimens and samples will go to NMNH others will go to associated units.  
+
 5.       PIs are from NMNH; some collectors are from other academic institutions. Some collected specimens and samples will go to NMNH others will go to the associated academic institutions or agency.  
+
 6.       PIs are from another SI unit, some collectors are from NMNH. Some collected specimens and samples will go to NMNH others will go to associated units.  
+
 7.     PIs are from another academic institution or agency, some collectors are from NMNH. Some collected specimens and samples will go to NMNH others will go to the associated academic institutions or agency.  
  
 ### 6.)   Can I import NMNH FIMS spreadsheets into Google Sheets?
