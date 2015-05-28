@@ -1,6 +1,6 @@
 ## May 27, 2015
 * deleted "Plate Buffer" from list of available fields. Existing "Genetic Sample Preservation Medium" should be used instead.
-* changed the following to "present" (shown in FIMS list but not checked) for Entomology:  
+* changed the following to "present" (shown in FIMS list but not pre-checked) for Entomology:  
     Genetic Sample Type Primary  
     Latitude Degrees  
     Latitude Minutes  
