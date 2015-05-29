@@ -1,7 +1,7 @@
 #### May 27-28, 2015
 * added the following terms as "present" for Entomology:  
     * _Image Creator_ [MulCreator_tab] – (Specimen), present for all, text, mapped Backend FIMS Primary Field name [creator] matches the DwC Simple Multimedia extension field name, using [imageCreator] for clarity.  
-    * _image description_ [MulDescription] – (Specimen), present for all, text, mapped Backend FIMS Primary Field name [description] matches the DwC Simple Multimedia extension field name, using [imageDescription] for clarity.  
+    * _Image description_ [MulDescription] – (Specimen), present for all, text, mapped Backend FIMS Primary Field name [description] matches the DwC Simple Multimedia extension field name, using [imageDescription] for clarity.  
     * _Publish to Web?_ [AdmPublishWebNoPassword] - (Specimen), present for all, Y/N, mapped Backend FIMS Primary Field Name [imagePublish]  
 
 * deleted "Plate Buffer" from list of available fields. Existing "Genetic Sample Preservation Medium" should be used instead.
